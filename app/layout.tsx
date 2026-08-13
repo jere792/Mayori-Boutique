@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Quicksand } from "next/font/google";
+import Header from "./layout/header/Header";
+import Main from "./layout/main/Main";
+import Footer from "./layout/footer/Footer";
 import "./globals.scss";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -24,7 +27,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="es"
       className={`${plusJakartaSans.variable} ${quicksand.variable}`}
     >
-      <body>{children}</body>
+      <body>
+        <Header />
+        <Main>{children}</Main>
+        <Footer />
+      </body>
     </html>
   );
 }

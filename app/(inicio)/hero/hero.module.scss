@@ -1,0 +1,210 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding: var(--space-lg) var(--space-xl);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  isolation: isolate;
+
+  // Recuadro mostaza suave
+  background: rgba(240, 222, 156, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  box-shadow: var(--shadow-ambient);
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-sm);
+    gap: var(--space-md);
+    margin-inline: calc(-1 * var(--space-sm));
+    border-radius: var(--radius-md);
+  }
+}
+
+// --- Formas decorativas de fondo ---
+.shapes {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.blobBlue {
+  position: absolute;
+  top: -10%;
+  right: -8%;
+  width: 40%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(90, 169, 214, 0.14);
+  filter: blur(60px);
+}
+
+.blobCoral {
+  position: absolute;
+  bottom: -20%;
+  left: 30%;
+  width: 45%;
+  aspect-ratio: 2.5 / 1;
+  border-radius: 50%;
+  background: rgba(254, 155, 155, 0.2);
+  filter: blur(48px);
+}
+
+// --- Contenido ---
+.content {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  max-width: 36rem;
+
+  @media (max-width: 768px) {
+    padding-inline: var(--space-sm);
+    padding-top: var(--space-md);
+  }
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #000000;
+  margin-bottom: var(--space-sm);
+}
+
+.subtitle {
+  font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: var(--space-sm);
+}
+
+.description {
+  font-size: var(--text-body-md);
+  font-weight: 500;
+  color: #000000;
+  max-width: 32rem;
+  margin-bottom: var(--space-lg);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: #e63946;
+  color: #000000;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  padding: 1rem 2.5rem;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sticker);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    opacity 0.2s ease;
+
+  &:hover {
+    opacity: 0.92;
+    box-shadow: var(--shadow-sticker-hover);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  @media (max-width: 768px) {
+    width: 100%;
+    justify-content: center;
+    padding: 0.75rem 1.75rem;
+  }
+}
+
+.ctaIcon {
+  display: flex;
+  flex-shrink: 0;
+}
+
+// --- Logo ---
+.visual {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+
+  @media (min-width: 769px) {
+    justify-content: flex-end;
+  }
+}
+
+.logoCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.8);
+  border: 2px solid var(--color-outline-variant);
+  box-shadow: var(--shadow-sticker);
+
+  @media (max-width: 768px) {
+    padding: var(--space-sm);
+    gap: var(--space-sm);
+    width: 100%;
+  }
+}
+
+.logoBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 9rem;
+  height: 6.5rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: rgba(240, 243, 255, 0.7);
+
+  @media (max-width: 768px) {
+    width: 6.5rem;
+    height: 4.75rem;
+  }
+}
+
+.plus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: #e63946;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: var(--shadow-sticker);
+
+  @media (max-width: 768px) {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1.125rem;
+  }
+}
+
+.logo {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}

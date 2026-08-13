@@ -10,7 +10,7 @@
   isolation: isolate;
 
   // Recuadro mostaza suave
-  background: rgba(240, 222, 156, 0.65);
+  background: var(--color-mustard-soft);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 2px solid rgba(255, 255, 255, 0.6);
@@ -75,21 +75,21 @@
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  color: #000000;
+  color: var(--color-on-background);
   margin-bottom: var(--space-sm);
 }
 
 .subtitle {
   font-size: clamp(1.125rem, 2.5vw, 1.375rem);
   font-weight: 600;
-  color: #000000;
+  color: var(--color-on-background);
   margin-bottom: var(--space-sm);
 }
 
 .description {
   font-size: var(--text-body-md);
   font-weight: 500;
-  color: #000000;
+  color: var(--color-on-background);
   max-width: 32rem;
   margin-bottom: var(--space-lg);
 }
@@ -98,8 +98,8 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-sm);
-  background: #e63946;
-  color: #000000;
+  background: var(--color-red);
+  color: var(--color-on-background);
   font-family: var(--font-heading);
   font-weight: 700;
   padding: 1rem 2.5rem;
@@ -187,7 +187,7 @@
   width: 2.75rem;
   height: 2.75rem;
   border-radius: 50%;
-  background: #e63946;
+  background: var(--color-red);
   color: #ffffff;
   font-family: var(--font-heading);
   font-size: 1.5rem;

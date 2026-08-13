@@ -19,12 +19,18 @@
   --color-tertiary-container: #e0c470;
   --color-on-tertiary-container: #443600;
 
-  --color-background: #fff8ee; // Cream
-  --color-on-background: #253b59; // Navy texto
+  --color-background: #fffdf5; // Blanco mostaza (fondo por defecto)
+  --color-on-background: #000000; // Texto negro
   --color-surface: #f9f9ff;
   --color-surface-container: #e6eeff;
   --color-surface-container-high: #dde9ff;
   --color-surface-container-highest: #d4e3ff;
+
+  // --- Tonalidades de marca (header / hero) ---
+  --color-mustard: #f0de9c; // Mostaza suave
+  --color-mustard-soft: rgba(240, 222, 156, 0.65); // Hero fondo
+  --color-mustard-faint: rgba(240, 222, 156, 0.8); // Acentos header/drawer
+  --color-red: #e63946; // Rojo CTA y "+"
 
   --color-error: #ba1a1a;
   --color-on-error: #ffffff;
@@ -109,7 +115,7 @@ body {
   min-height: 100%;
   display: flex;
   flex-direction: column;
-  background: #fffdf5;
+  background: var(--color-background);
   color: var(--color-on-background);
   font-family: var(--font-body);
   font-size: var(--text-body-md);
@@ -171,14 +177,4 @@ h3 {
   max-width: var(--container-max);
   margin-inline: auto;
   padding-inline: var(--gutter);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-background: #021c39;
-    --color-on-background: #ebf1ff;
-    --color-surface: #1a314f;
-    --color-surface-container: #263c5a;
-    --color-surface-container-high: #314763;
-  }
 }

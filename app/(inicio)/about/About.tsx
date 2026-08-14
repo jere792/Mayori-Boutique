@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section className={styles.section} id="nosotros">
       <div className={styles.header}>
-        <h2 className={styles.title}>Sobre nosotros</h2>
+        <h2 className={styles.title}>Conócenos mejor</h2>
       </div>
 
       <div className={styles.layout}>
@@ -32,13 +32,15 @@ export default function About() {
         </div>
 
         <div className={styles.visual}>
-          <Image
-            className={styles.logo}
-            src={LOGO_URL}
-            alt="Mayori Boutique"
-            width={360}
-            height={360}
-          />
+          <div className={styles.logoFrame}>
+            <Image
+              className={styles.logo}
+              src={LOGO_URL}
+              alt="Mayori Boutique"
+              width={360}
+              height={360}
+            />
+          </div>
         </div>
       </div>
     </section>

@@ -73,9 +73,11 @@ export default function Footer() {
 
         <div className={styles.contact}>
           <h3 className={styles.heading}>Contacto</h3>
-          <p className={styles.text}>Mayori Boutique</p>
-          <p className={styles.text}>Lima, Perú</p>
-          <p className={styles.text}>Feria · Stand 34</p>
+          <div className={styles.contactRow}>
+            <p className={styles.text}>Mayori Boutique</p>
+            <p className={styles.text}>Lima, Perú</p>
+            <p className={styles.text}>Feria · Stand 34</p>
+          </div>
         </div>
 
         <div className={styles.socials}>

@@ -3,6 +3,7 @@ import PromoBanner from "./promoBanner/PromoBanner";
 import ProductGrid from "./productGrid/ProductGrid";
 import About from "./about/About";
 import Location from "./location/Location";
+import NewProducts from "./newProducts/NewProducts";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <ProductGrid />
       <Location />
       <About />
+      <NewProducts />
     </div>
   );
 }

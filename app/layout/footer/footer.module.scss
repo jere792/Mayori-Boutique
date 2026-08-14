@@ -16,7 +16,7 @@
   }
 
   @media (max-width: 768px) {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: var(--space-md);
   }
 }
@@ -26,6 +26,10 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-sm);
+
+  @media (max-width: 768px) {
+    grid-column: 1 / -1;
+  }
 }
 
 .logo {
@@ -73,6 +77,12 @@
   gap: var(--space-xs);
 }
 
+.contactRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xs);
+}
+
 .text {
   font-size: var(--text-body-md);
   color: rgba(255, 255, 255, 0.75);
@@ -82,6 +92,10 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-sm);
+
+  @media (max-width: 768px) {
+    grid-column: 1 / -1;
+  }
 }
 
 .socialsRow {
@@ -89,6 +103,12 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-sm);
+
+  @media (max-width: 768px) {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
 }
 
 .socialLink {

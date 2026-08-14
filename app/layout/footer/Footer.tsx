@@ -69,6 +69,9 @@ export default function Footer() {
           <a href="/#nosotros" className={styles.link}>
             Nosotros
           </a>
+          <a href="/#ubicacion" className={styles.link}>
+            Ubicación
+          </a>
         </nav>
 
         <div className={styles.contact}>

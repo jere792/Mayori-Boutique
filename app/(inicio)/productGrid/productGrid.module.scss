@@ -295,3 +295,106 @@
     transform: scale(0.95);
   }
 }
+
+// --- Card "Descubre nuestras nuevas colecciones" ---
+.newCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 0 0 calc(25% - (var(--space-md) * 3) / 4);
+  scroll-snap-align: start;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: #000000;
+  color: #ffffff;
+  box-shadow: var(--shadow-sticker);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-sticker-hover);
+  }
+
+  @media (max-width: 768px) {
+    flex-basis: auto;
+    width: 100%;
+    min-height: 12rem;
+    padding: var(--space-sm);
+    gap: var(--space-lg);
+    justify-content: center;
+  }
+}
+
+.newCardContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  align-items: center;
+  text-align: center;
+  width: 100%;
+
+  @media (max-width: 768px) {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.newCardTitle {
+  font-size: var(--text-body-lg);
+  font-weight: 800;
+  color: #ffffff;
+  text-align: center;
+
+  @media (max-width: 768px) {
+    font-size: var(--text-body-md);
+  }
+}
+
+.newCardText {
+  font-size: var(--text-body-md);
+  color: rgba(255, 255, 255, 0.75);
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.newCardButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-full);
+  background: #25d366;
+  color: #ffffff;
+  font-size: var(--text-body-md);
+  font-weight: 700;
+  transition: opacity 0.2s ease;
+
+  &:hover {
+    opacity: 0.92;
+  }
+
+  @media (max-width: 768px) {
+    padding: 0.625rem 0.875rem;
+    font-size: var(--text-body-sm);
+    width: 100%;
+  }
+}
+
+.newCardButtonShort {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: inline;
+  }
+}
+
+.newCardButtonText {
+  @media (max-width: 768px) {
+    display: none;
+  }
+}

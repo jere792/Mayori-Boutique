@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  adapterPath: require.resolve("./build/adapter.js"),
 };
 
 export default nextConfig;

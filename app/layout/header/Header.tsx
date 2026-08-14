@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { href: "/", label: "Inicio" },
   { href: "/#productos", label: "Productos" },
   { href: "/#nosotros", label: "Nosotros" },
+  { href: "/#ubicacion", label: "Ubicación" },
 ];
 
 const SOCIAL_LINKS = [

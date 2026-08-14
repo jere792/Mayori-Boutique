@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { products } from "@/app/data/products";
+import { products, productSlug } from "@/app/data/products";
 import type { Product } from "@/app/data/products";
 import styles from "./productGrid.module.scss";
 
@@ -58,7 +58,8 @@ export default function ProductGrid() {
       <div className={styles.header}>
         <h2 className={styles.title}>Productos</h2>
         <p className={styles.subtitle}>
-          Nuestros favoritos con un toque lleno de ternura.
+          Polos y prendas para niñas, adolescentes y jóvenes, con un toque
+          lleno de ternura.
         </p>
       </div>
 
@@ -137,7 +138,7 @@ export default function ProductGrid() {
 function ProductCard({ product }: { product: Product }) {
   return (
     <Link
-      href={`/producto/${product.id}`}
+      href={`/producto/${productSlug(product)}`}
       className={styles.card}
       aria-label={`Ver ${product.nombre}`}
     >

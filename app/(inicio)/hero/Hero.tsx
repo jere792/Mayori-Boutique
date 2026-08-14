@@ -17,6 +17,7 @@ export default function Hero() {
       </div>
 
       <div className={styles.content}>
+        <span className={styles.badge}>Estamos en la feria · Stand 34</span>
         <h1 className={styles.title}>Descubre tu estilo</h1>
         <p className={styles.subtitle}>
           Polos anime, K-pop y diseños kawaii

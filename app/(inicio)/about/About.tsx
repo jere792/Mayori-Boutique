@@ -4,24 +4,6 @@ import styles from "./about.module.scss";
 const LOGO_URL =
   "https://res.cloudinary.com/dpnxbnqxu/image/upload/v1786656403/logotipo-mayuri_r6wzbd.png";
 
-const FEATURES = [
-  {
-    title: "Diseños únicos",
-    description:
-      "Modelos originales y llenos de personalidad inspirados en anime, K-pop y kawaii.",
-  },
-  {
-    title: "Para todos",
-    description:
-      "Polos y prendas para niños, adolescentes y jóvenes, para el día a día y eventos.",
-  },
-  {
-    title: "Atención cercana",
-    description:
-      "Te ayudamos a encontrar ese diseño que va contigo, con atención amable.",
-  },
-];
-
 export default function About() {
   return (
     <section className={styles.section} id="nosotros">
@@ -38,8 +20,9 @@ export default function About() {
           </p>
           <p className={styles.text}>
             Seleccionamos modelos originales y llenos de personalidad para que
-            expreses tu estilo único. Contamos con polos y prendas para niños,
-            adolescentes y jóvenes, ideales para el día a día, eventos y ferias.
+            expreses tu estilo único. Contamos con polos para niñas,
+            adolescentes y jóvenes y prendas para mujer, ideales para el día a
+            día, eventos y ferias.
           </p>
           <p className={styles.text}>
             Nos encanta acercarte productos divertidos, modernos y accesibles,
@@ -57,15 +40,6 @@ export default function About() {
             height={360}
           />
         </div>
-      </div>
-
-      <div className={styles.features}>
-        {FEATURES.map((feature) => (
-          <article key={feature.title} className={styles.card}>
-            <h3 className={styles.cardTitle}>{feature.title}</h3>
-            <p className={styles.cardText}>{feature.description}</p>
-          </article>
-        ))}
       </div>
     </section>
   );

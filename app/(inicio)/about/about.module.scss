@@ -58,47 +58,18 @@
 }
 
 .logo {
-  width: 16rem;
-  height: 16rem;
+  width: 18rem;
+  height: 18rem;
   object-fit: contain;
   border-radius: var(--radius-full);
   border: 2px solid var(--color-outline-variant);
   background: rgba(255, 255, 255, 0.8);
   box-shadow: var(--shadow-sticker);
-  padding: var(--space-sm);
+  padding: var(--space-lg);
 
   @media (max-width: 768px) {
-    width: 11rem;
-    height: 11rem;
+    width: 13rem;
+    height: 13rem;
+    padding: var(--space-md);
   }
-}
-
-.features {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-md);
-
-  @media (max-width: 768px) {
-    grid-template-columns: 1fr;
-  }
-}
-
-.card {
-  padding: var(--space-md);
-  border-radius: var(--radius-lg);
-  background: var(--color-mustard-faint);
-  border: 2px solid var(--color-outline-variant);
-  box-shadow: var(--shadow-sticker);
-}
-
-.cardTitle {
-  font-size: var(--text-body-lg);
-  font-weight: 700;
-  color: #000000;
-  margin-bottom: var(--space-xs);
-}
-
-.cardText {
-  font-size: var(--text-body-sm);
-  color: rgba(0, 0, 0, 0.7);
 }

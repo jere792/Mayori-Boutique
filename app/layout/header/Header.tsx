@@ -19,6 +19,7 @@ const SOCIAL_LINKS = [
     href: "https://www.facebook.com/profile.php?id=100063953535425",
     label: "Facebook",
     color: "#1877F2",
+    background: "#1877F2",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -35,6 +36,8 @@ const SOCIAL_LINKS = [
     href: "https://www.instagram.com/mayuri.cute.style/",
     label: "Instagram",
     color: "#E4405F",
+    background:
+      "linear-gradient(45deg, #feda75 0%, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5 100%)",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -144,7 +147,7 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.socialLink}
-                style={{ backgroundColor: social.color }}
+                style={{ background: social.background }}
               >
                 <span className={styles.socialIcon}>{social.icon}</span>
                 {social.label}

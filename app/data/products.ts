@@ -1,4 +1,4 @@
-export interface Product {
+﻿export interface Product {
   id: string;
   nombre: string;
   precio: number;
@@ -11,7 +11,7 @@ export const products: Product[] = [
   {
     id: "1",
     nombre: "Polo Totoro",
-    precio: 180,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo Totoro.",
     imagen:
@@ -20,7 +20,7 @@ export const products: Product[] = [
   {
     id: "2",
     nombre: "Polo Sailor Moon",
-    precio: 410,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo Sailor Moon.",
     imagen:
@@ -29,7 +29,7 @@ export const products: Product[] = [
   {
     id: "3",
     nombre: "Polo Sakura Card Captor",
-    precio: 180,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo Sakura Card Captor.",
     imagen:
@@ -38,7 +38,7 @@ export const products: Product[] = [
   {
     id: "4",
     nombre: "Polos Crop",
-    precio: 150,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polos crop.",
     imagen:
@@ -47,7 +47,7 @@ export const products: Product[] = [
   {
     id: "5",
     nombre: "Polo Gatos Kawai 1",
-    precio: 120,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo gatos kawai 1.",
     imagen:
@@ -56,7 +56,7 @@ export const products: Product[] = [
   {
     id: "6",
     nombre: "Polo Gatos Kawai 2",
-    precio: 120,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo gatos kawai 2.",
     imagen:
@@ -65,7 +65,7 @@ export const products: Product[] = [
   {
     id: "7",
     nombre: "Polo Conejos Kawai",
-    precio: 120,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo conejitos kawai.",
     imagen:
@@ -74,7 +74,7 @@ export const products: Product[] = [
   {
     id: "8",
     nombre: "Polo Capibara",
-    precio: 120,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo capibara.",
     imagen:
@@ -83,7 +83,7 @@ export const products: Product[] = [
   {
     id: "9",
     nombre: "Polo BTS",
-    precio: 120,
+    precio: 25,
     categoria: "Polos",
     descripcion: "Polo BTS.",
     imagen:
@@ -92,7 +92,7 @@ export const products: Product[] = [
   {
     id: "10",
     nombre: "Falda BTS",
-    precio: 150,
+    precio: 25,
     categoria: "Faldas",
     descripcion: "Falda BTS.",
     imagen:
@@ -101,7 +101,7 @@ export const products: Product[] = [
   {
     id: "11",
     nombre: "Falda Demon Slayer",
-    precio: 200,
+    precio: 25,
     categoria: "Faldas",
     descripcion: "Falda Demon Slayer.",
     imagen:
@@ -110,7 +110,7 @@ export const products: Product[] = [
   {
     id: "12",
     nombre: "Falda Gato Luna",
-    precio: 120,
+    precio: 25,
     categoria: "Faldas",
     descripcion: "Falda Gato Luna.",
     imagen:
@@ -119,7 +119,7 @@ export const products: Product[] = [
   {
     id: "13",
     nombre: "Falda Kurumi",
-    precio: 350,
+    precio: 25,
     categoria: "Faldas",
     descripcion: "Falda Kurumi.",
     imagen:
@@ -128,7 +128,7 @@ export const products: Product[] = [
   {
     id: "14",
     nombre: "Falda Akatsuki",
-    precio: 90,
+    precio: 25,
     categoria: "Faldas",
     descripcion: "Falda Akatsuki.",
     imagen:
@@ -137,7 +137,7 @@ export const products: Product[] = [
   {
     id: "15",
     nombre: "Falda Psyco Family",
-    precio: 260,
+    precio: 25,
     categoria: "Faldas",
     descripcion: "Falda Psyco Family.",
     imagen:
@@ -147,4 +147,17 @@ export const products: Product[] = [
 
 export function getProduct(id: string): Product | undefined {
   return products.find((product) => product.id === id);
+}
+
+export function productSlug(product: Product): string {
+  return product.nombre
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+export function getProductBySlug(slug: string): Product | undefined {
+  return products.find((product) => productSlug(product) === slug);
 }
